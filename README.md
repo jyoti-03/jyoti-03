@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 I'm Jyotirani Behera
 🔭 Software Engineer & Data Analyst with hands-on experience in Java automation testing, PySpark, SQL, and AWS<br>💻 Developed web applications and automated testing frameworks using Java, Selenium, HTML, CSS, and JavaScript<br>📊 Experienced in building ETL pipelines and delivering data-driven insights for business decision-making<br>👯 Open to freelancing and project collaborations<br>💬 Ask me about Python, SQL, Automation Testing, and Data Analysis<br>📫 How to reach me: jyotirani0316@gmail.com
 
 
